@@ -1,0 +1,32 @@
+﻿# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Binaries
+bin/
+obj/
+
+# Build
+build/
+Build/
+
+# Local User Settings
+.suo
+.user
+.userprefs
+
+# Visual Studio 2015/2017 cache/options
+.vs/
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/

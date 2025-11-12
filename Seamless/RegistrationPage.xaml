@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Seamless.RegistrationPage"
+             Title="Create Account"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0" Padding="30,15">
+
+            <Label 
+                        Text="Create Your Account"
+                        FontSize="30"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="#F7971E"
+                        Margin="0,0,0,40"/>
+
+            <Label Text="First Name"
+                   FontAttributes="Bold"
+                   TextColor="#333333"
+                   Margin="0,0,0,1" />
+                   
+            <Border
+                            Stroke="#E0E0E0" 
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 10" 
+                            BackgroundColor="#F9F9F9" 
+                            Padding="5" 
+                            HeightRequest="55"
+                            Margin="0,0,0,30">
+                <Entry Placeholder="First Name" 
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center"/>
+            </Border>
+            
+            <Label Text="Last Name"
+           FontAttributes="Bold"
+           TextColor="#333333"
+           Margin="0,0,0,1"/>
+            
+            <Border Stroke="#E0E0E0" 
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 10" 
+                            BackgroundColor="#F9F9F9" 
+                            Padding="5" 
+                            HeightRequest="55"
+                            Margin="0,0,0,30">
+                <Entry Placeholder="Last Name" 
+                       BackgroundColor="Transparent"
+                       VerticalOptions="Center"/>
+            </Border>
+            <Label Text="Email"
+           FontAttributes="Bold"
+           TextColor="#333333"
+           Margin="0,0,0,1" />
+            <Border Stroke="#E0E0E0" 
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 10" 
+                            BackgroundColor="#F9F9F9" 
+                            Padding="5" 
+                            HeightRequest="55"
+                            Margin="0,0,0,30">
+                <Entry Placeholder="Email" 
+                               Keyboard="Email" 
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center"/>
+            </Border>
+            
+            <Label Text="Password"
+           FontAttributes="Bold"
+           TextColor="#333333"
+           Margin="0,0,0,1" />
+            
+            <Border Stroke="#E0E0E0" 
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 10" 
+                            BackgroundColor="#F9F9F9" 
+                            Padding="5" 
+                            HeightRequest="55"
+                            Margin="0,0,0,10">
+                <Entry Placeholder="Password" 
+                               IsPassword="True" 
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center"/>
+            </Border>
+            <Label Text="Confirm Password"
+           FontAttributes="Bold"
+           TextColor="#333333"
+           Margin="0,0,0,1" />
+            <Border Stroke="#E0E0E0" 
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 10" 
+                            BackgroundColor="#F9F9F9" 
+                            Padding="5" 
+                            HeightRequest="55"
+                            Margin="0,0,0,50">
+                <Entry Placeholder="Confirm Password" 
+                               IsPassword="True" 
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center"/>
+            </Border>
+
+
+            <Button 
+                        Text="Register"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        HeightRequest="55"
+                        TextColor="White"
+                        BackgroundColor="#F7971E" 
+                        CornerRadius="28"
+                        Margin="0,20,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
