@@ -39,7 +39,7 @@
                     Padding="5" 
                     HeightRequest="55"
                     Margin="0,0,0,30">
-                <Entry Placeholder="Enter your email"
+                <Entry  x:Name="EmailEntry" Placeholder="Enter your email"
                        Keyboard="Email" 
                        BackgroundColor="Transparent"
                        VerticalOptions="Center"/>
@@ -56,7 +56,7 @@
                     Padding="5" 
                     HeightRequest="55"
                     Margin="0,0,0,50">
-                <Entry Placeholder="Enter your password"
+                <Entry x:Name="PasswordEntry" Placeholder="Enter your password"
                        IsPassword="True" 
                        BackgroundColor="Transparent"
                        VerticalOptions="Center"/>
@@ -64,6 +64,7 @@
 
             <Button 
                 Text="Sign In"
+                Clicked="OnLoginClicked"
                 FontSize="18"
                 FontAttributes="Bold"
                 HeightRequest="55"
